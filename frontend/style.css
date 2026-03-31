@@ -1,3 +1,51 @@
-.body {
-    background-color: aqua;
+body {
+    /* 1. De Motor: Alles in het midden zetten */
+    display: flex;
+    justify-content: center; /* Horizontaal */
+    align-items: center;     /* Verticaal */
+    
+    /* 2. De Vloer: Zorg dat de body het hele scherm vult */
+    min-height: 100vh;
+    margin: 0;
+    
+    /* 3. De Achtergrond van de Showroom */
+    background-color: #ffffff; 
+    font-family: sans-serif;
+}
+
+.inlog-container {
+    /* De Auto: Het vierkantje zelf */
+    background-color: #1a1a1a; /* Net iets lichter dan de body zodat je hem ziet */
+    color: white;              /* Licht aan: tekst wordt wit! */
+    padding: 40px;             /* Ademruimte binnenin */
+    border-radius: 15px;       /* Moderne Mercedes-hoeken */
+    max-width: 350px;          /* Niet te breed */
+    width: 100%;
+    
+    /* De Schaduw: (x-as, y-as, vervaging, grootte, kleur) */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    
+    text-align: center;        /* Alles in de box ook netjes in het midden */
+}
+
+/* Bonus: Maak die inputs ook even strak */
+input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    background: #222;
+    color: white;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 20px;
 }

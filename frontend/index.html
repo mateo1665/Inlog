@@ -1,20 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>inlog</title>
+    <title>V8-Showroom - Inlog</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
 </head>
 <body>
-    <a href="main.js"></a>
-    <h2>Inlog</h2>
-    <div id="center">
-        <label for="username">username:</label><br>
-        <input type="name" id="username" username="username"><br>
-        <label for="password">password:</label><br>
-        <input type="password" id="password" password="password"><br>
-        <button type="button">login</button><br>
+
+    <div id="login-container">
+        <h2>Inloggen</h2>
+        <div class="input-group">
+            <label for="username">Gebruikersnaam:</label>
+            <input type="text" id="username" name="username" required>
+        </div>
+        <div class="input-group">
+            <label for="password">Wachtwoord:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+        <button type="button" id="login-btn">Login</button>
+        <p id="message"></p>
     </div>
 
 </body>
