@@ -1,0 +1,4 @@
+fast api de motor van de backend 
+uvicorm om de backend te kunnen draaien 
+psycopg2-binary om python te laten praten met postgress
+passlub[bycript]
